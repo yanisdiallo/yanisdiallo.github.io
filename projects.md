@@ -16,7 +16,10 @@ permalink: /projects/
             <a href="#robot-localisation-planning">Localisation &amp; planning</a>
             <a href="#robot-failure-classification">Failure classification</a>
             <a href="#abb-engine-assembly">ABB assembly</a>
+            <a href="#abb-deburring">ABB deburring</a>
             <a href="#cooken">Cooken</a>
+            <a href="#robotic-musician">Robotic musician</a>
+            <a href="#poppy-stereo-vision">Stereo vision</a>
             <a href="#turtlebot">TurtleBot</a>
             <a href="#wind-turbine">Wind turbine</a>
             <a href="#weather-station">Weather station</a>
@@ -212,14 +215,35 @@ permalink: /projects/
         </div>
     </article>
 
+    <article class="portfolio-project" id="abb-deburring" aria-labelledby="abb-deburring-title">
+        <p class="project-kicker">Robotics &amp; Automation · ECAM Lyon · May 2022 · Team of two</p>
+        <h2 id="abb-deburring-title">Robotic Deburring Cell Design</h2>
+        <div class="project-tools" aria-label="Project technologies and areas">
+            <span>ABB RobotStudio</span><span>RAPID</span><span>Cell design</span><span>Feasibility study</span>
+        </div>
+        <p>Co-designed a robotic cell for deburring boat-engine propellers with Karl El Murr. Used ABB RobotStudio to explore the layout, robot selection and feasibility of automating the process.</p>
+        <p>Selected an ABB IRB 4600 configuration against a combined tool-and-part load of 14 kg and a required reach of 2 m. Designed a cell occupying approximately 14 m², with conveyors, perimeter fencing and operator access.</p>
+        <p>Prepared an equipment cost estimate and investigated robot paths in RAPID. Singularities prevented the complete simulation from running successfully, so cycle time, throughput and return on investment were not validated.</p>
+        <div class="project-gallery">
+            <figure class="project-figure" style="grid-column: 1 / -1;">
+                <a class="project-image-link project-image-link-wide" href="{{ '/assets/images/projects/abb-deburring-cell.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Proposed propeller-deburring cell in RobotStudio at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/abb-deburring-cell.png' | relative_url }}" alt="RobotStudio model of an ABB robot between conveyors inside a fenced deburring cell" width="734" height="464" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Proposed propeller-deburring cell in RobotStudio</figcaption>
+            </figure>
+        </div>
+    </article>
+
     <article class="portfolio-project" id="cooken" aria-labelledby="cooken-title">
         <p class="project-kicker"><time datetime="2021-09">September 2021</time> – <time datetime="2022-05">May 2022</time> · Innovation project · Team of seven</p>
         <h2 id="cooken-title">Cooken: Cordless Heated Lunchbox</h2>
         <div class="project-tools" aria-label="Project areas">
-            <span>Product design</span><span>CAD</span><span>Market analysis</span>
+            <span>Product design</span><span>CAD</span><span>PID control</span><span>ATmega328P</span><span>Multisim</span>
         </div>
         <p>Worked in a multidisciplinary team of seven at ECAM Lyon on Cooken, a battery-powered lunchbox concept designed to heat meals without a power socket. The team brought together robotics, energy, mechanical engineering and supply chain backgrounds.</p>
         <p>The project combined user-needs analysis, competitor research and product design with a business model and go-to-market strategy. Following technical feedback, the concept was refocused on portable heating. The proposal included CAD renders of the assembled product and its internal components.</p>
+        <p>Co-developed the heating-control electronics with Gautier Reynes: an ATmega328P-based PID controller concept, thermocouple feedback and a MOSFET switching stage for a 12 V heating pad. Investigated the power circuit in Multisim and assembled a physical prototype using an external supply during development.</p>
+        <p>The technical note documents circuit simulation and hardware troubleshooting. The physical heating-control circuit was not yet functional at that stage, so stable closed-loop temperature regulation and battery-powered operation were not demonstrated.</p>
         <div class="project-gallery">
             <figure class="project-figure">
                 <a class="project-image-link" href="{{ '/assets/images/projects/cooken-lunchbox.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the Cooken lunchbox CAD render at full size (opens in a new tab)">
@@ -232,6 +256,74 @@ permalink: /projects/
                     <img src="{{ '/assets/images/projects/cooken-exploded-view.jpg' | relative_url }}" alt="Exploded CAD view showing the Cooken lunchbox lid, food container, heating and electronics layers, battery pack and outer casing" width="626" height="693" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Exploded view of the product components</figcaption>
+            </figure>
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/cooken-heater-simulation.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Heating power-stage simulation at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/cooken-heater-simulation.png' | relative_url }}" alt="Multisim schematic used to investigate the lunchbox heating power circuit" width="540" height="434" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Heating power-stage simulation</figcaption>
+            </figure>
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/cooken-electronics-prototype.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Electronics prototype during troubleshooting at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/cooken-electronics-prototype.png' | relative_url }}" alt="Assembled Cooken electronic circuit connected to an external power supply" width="351" height="263" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Electronics prototype during troubleshooting</figcaption>
+            </figure>
+        </div>
+    </article>
+
+    <article class="portfolio-project" id="robotic-musician" aria-labelledby="robotic-musician-title">
+        <p class="project-kicker">IT &amp; Robotics Labs · ECAM Lyon · Spring 2022 · Team of seven</p>
+        <h2 id="robotic-musician-title">Robotic Musician: Poppy Ergo Jr</h2>
+        <div class="project-tools" aria-label="Project technologies and areas">
+            <span>C++</span><span>Dynamixel SDK</span><span>Poppy Ergo Jr</span><span>MIDI</span><span>ESP32</span><span>Velostat</span>
+        </div>
+        <p>Contributed to a robotic musician prototype combining a Poppy Ergo Jr arm, a custom 12-key pressure-sensitive keyboard and a MIDI sound-generation pipeline.</p>
+        <p>Worked with Karl El Murr and Thomas Olive on robot programming in C++ using the Dynamixel SDK. Recorded and replayed joint positions, decomposed downward motion into smaller steps to adjust speed, and used joint-torque feedback with a position condition to trigger retraction after contact.</p>
+        <p>The team assembled and wired the Velostat keyboard and tested an initial MIDI interface. Robot positioning and contact motions were demonstrated; reliable key detection and full integration of melody playback remained under development in the available report.</p>
+        <div class="project-gallery">
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/poppy-musician-prototype.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Robot and custom keyboard prototype at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/poppy-musician-prototype.jpg' | relative_url }}" alt="Poppy Ergo Jr and the wired pressure-sensitive keyboard on a laboratory desk" width="1600" height="734" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Robot and custom keyboard prototype</figcaption>
+            </figure>
+            <figure class="project-figure" style="grid-column: 1 / -1;">
+                <a class="project-image-link project-image-link-wide" href="{{ '/assets/images/projects/poppy-musician-system.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View MIDI, robot motion and sound-generation architecture at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/poppy-musician-system.png' | relative_url }}" alt="System diagram linking a MIDI melody to robot movements, pressure sensors, ESP32 and audio synthesis" width="1355" height="481" loading="lazy" decoding="async">
+                </a>
+                <figcaption>MIDI, robot motion and sound-generation architecture</figcaption>
+            </figure>
+        </div>
+    </article>
+
+    <article class="portfolio-project" id="poppy-stereo-vision" aria-labelledby="poppy-stereo-vision-title">
+        <p class="project-kicker">Advanced Robotics · ECAM Lyon · Semester 1, 2021–2022 · Team of four</p>
+        <h2 id="poppy-stereo-vision-title">Stereo Vision for Robotic Manipulation</h2>
+        <div class="project-tools" aria-label="Project technologies and areas">
+            <span>OpenCV</span><span>C++</span><span>ROS</span><span>Stereo calibration</span><span>CAD</span>
+        </div>
+        <p>Worked with Timothé Petitjean, Thomas Olive and Ulysse Henriot on stereo perception for a Poppy Ergo Jr, with the longer-term aim of locating and manipulating tic-tac-toe pieces.</p>
+        <p>The team calibrated two webcams using approximately 20 paired chessboard images, saved the calibration parameters and applied image rectification with OpenCV. Obtained a live disparity map from the two camera streams.</p>
+        <p>Combined perception work with ROS and Dynamixel exploration and designed an adjustable camera support in CAD. The demonstrated outcome was the stereo-calibration and disparity pipeline; robot-frame integration and autonomous game play were not completed.</p>
+        <div class="project-gallery">
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/poppy-stereo-calibration.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Stereo-camera calibration using a chessboard at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/poppy-stereo-calibration.png' | relative_url }}" alt="Chessboard corners detected in paired webcam images during stereo calibration" width="1074" height="343" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Stereo-camera calibration using a chessboard</figcaption>
+            </figure>
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/poppy-stereo-disparity.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Live stereo disparity result at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/poppy-stereo-disparity.png' | relative_url }}" alt="Left and right webcam views of a hand beside the computed disparity map" width="866" height="495" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Live stereo disparity result</figcaption>
+            </figure>
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/poppy-camera-support.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Adjustable camera-support design at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/poppy-camera-support.png' | relative_url }}" alt="CAD model of an adjustable support holding two cameras above the robot workspace" width="657" height="635" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Adjustable camera-support design</figcaption>
             </figure>
         </div>
     </article>
