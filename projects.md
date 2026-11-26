@@ -242,7 +242,7 @@ permalink: /projects/
         </div>
         <p>Worked in a multidisciplinary team of seven at ECAM Lyon on Cooken, a battery-powered lunchbox concept designed to heat meals without a power socket. The team brought together robotics, energy, mechanical engineering and supply chain backgrounds.</p>
         <p>The project combined user-needs analysis, competitor research and product design with a business model and go-to-market strategy. Following technical feedback, the concept was refocused on portable heating. The proposal included CAD renders of the assembled product and its internal components.</p>
-        <p>Co-developed the heating-control electronics with Gautier Reynes: an ATmega328P-based PID controller concept, thermocouple feedback and a MOSFET switching stage for a 12 V heating pad. Investigated the power circuit in Multisim and assembled a physical prototype using an external supply during development.</p>
+        <p><strong>My contribution:</strong> co-developed the heating-control electronics with Gautier Reynes: an ATmega328P-based PID controller concept, thermocouple feedback and a MOSFET switching stage for a 12 V heating pad. Investigated the power circuit in Multisim and assembled a physical prototype using an external supply during development.</p>
         <p>The technical note documents circuit simulation and hardware troubleshooting. The physical heating-control circuit was not yet functional at that stage, so stable closed-loop temperature regulation and battery-powered operation were not demonstrated.</p>
         <div class="project-gallery">
             <figure class="project-figure">
@@ -258,14 +258,14 @@ permalink: /projects/
                 <figcaption>Exploded view of the product components</figcaption>
             </figure>
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/cooken-heater-simulation.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Heating power-stage simulation at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/cooken-heater-simulation.png' | relative_url }}" alt="Multisim schematic used to investigate the lunchbox heating power circuit" width="540" height="434" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/cooken-heater-simulation-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Heating power-stage simulation at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/cooken-heater-simulation-original.png' | relative_url }}" alt="Multisim heating power-stage simulation with the switching waveform and circuit measurements" width="1394" height="676" loading="lazy" decoding="async">
                 </a>
-                <figcaption>Heating power-stage simulation</figcaption>
+                <figcaption>Heating power-stage simulation and switching waveform</figcaption>
             </figure>
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/cooken-electronics-prototype.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Electronics prototype during troubleshooting at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/cooken-electronics-prototype.png' | relative_url }}" alt="Assembled Cooken electronic circuit connected to an external power supply" width="351" height="263" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/cooken-electronics-prototype-original.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Electronics prototype during troubleshooting at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/cooken-electronics-prototype-original.jpg' | relative_url }}" alt="Assembled Cooken electronic circuit connected to an external power supply" width="805" height="604" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Electronics prototype during troubleshooting</figcaption>
             </figure>
@@ -279,7 +279,7 @@ permalink: /projects/
             <span>C++</span><span>Dynamixel SDK</span><span>Poppy Ergo Jr</span><span>MIDI</span><span>ESP32</span><span>Velostat</span>
         </div>
         <p>Contributed to a robotic musician prototype combining a Poppy Ergo Jr arm, a custom 12-key pressure-sensitive keyboard and a MIDI sound-generation pipeline.</p>
-        <p>Worked with Karl El Murr and Thomas Olive on robot programming in C++ using the Dynamixel SDK. Recorded and replayed joint positions, decomposed downward motion into smaller steps to adjust speed, and used joint-torque feedback with a position condition to trigger retraction after contact.</p>
+        <p><strong>My contribution:</strong> worked with Karl El Murr and Thomas Olive on robot programming in C++ using the Dynamixel SDK. Recorded and replayed joint positions, decomposed downward motion into smaller steps to adjust speed, and used joint-torque feedback with a position condition to trigger retraction after contact.</p>
         <p>The team assembled and wired the Velostat keyboard and tested an initial MIDI interface. Robot positioning and contact motions were demonstrated; reliable key detection and full integration of melody playback remained under development in the available report.</p>
         <div class="project-gallery">
             <figure class="project-figure">
@@ -334,18 +334,18 @@ permalink: /projects/
         <div class="project-tools" aria-label="Tools used">
             <span>ROS</span><span>TurtleBot</span><span>catkin</span>
         </div>
-        <p>Set up the ROS environment and TurtleBot, and created a package in a catkin workspace. Programmed the robot to map its surroundings while avoiding obstacles, turning by a random angle when an object was detected in its path.</p>
-        <p>The project produced a map of the explored environment, shown alongside the original test environment below.</p>
+        <p><strong>My contribution:</strong> set up the ROS environment and TurtleBot, and created a package in a catkin workspace. Programmed the robot to map its surroundings while avoiding obstacles, turning by a random angle when an object was detected in its path.</p>
+        <p><strong>Result:</strong> the project produced a map of the explored environment, shown alongside the original test environment below.</p>
         <div class="project-gallery">
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/turtlebot-environment.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the TurtleBot test environment at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/turtlebot-environment.jpg' | relative_url }}" alt="Simulated indoor environment used for the TurtleBot mapping project" width="347" height="285" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/turtlebot-environment-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the TurtleBot test environment at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/turtlebot-environment-original.png' | relative_url }}" alt="Simulated indoor environment used for the TurtleBot mapping project" width="850" height="699" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Environment to be mapped</figcaption>
             </figure>
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/turtlebot-map.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the resulting TurtleBot map at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/turtlebot-map.jpg' | relative_url }}" alt="Occupancy map produced during the TurtleBot exploration" width="364" height="246" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/turtlebot-map-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the resulting TurtleBot map at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/turtlebot-map-original.png' | relative_url }}" alt="Occupancy map produced during the TurtleBot exploration" width="1850" height="1055" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Mapping result</figcaption>
             </figure>
@@ -362,14 +362,14 @@ permalink: /projects/
         <p>Used the numerical results to redesign the blades and update their geometry.</p>
         <div class="project-gallery">
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/wind-turbine-initial.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the initial wind turbine CAD model at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/wind-turbine-initial.jpg' | relative_url }}" alt="Initial three-bladed wind turbine assembly modelled in PTC Creo" width="380" height="323" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/wind-turbine-initial-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the initial wind turbine CAD model at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/wind-turbine-initial-original.png' | relative_url }}" alt="Initial three-bladed wind turbine assembly modelled in PTC Creo" width="764" height="651" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Initial turbine design</figcaption>
             </figure>
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/wind-turbine-redesigned.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the redesigned wind turbine blades at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/wind-turbine-redesigned.jpg' | relative_url }}" alt="Revised wind turbine blades with a narrower, tapered geometry" width="351" height="287" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/wind-turbine-redesigned-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the redesigned wind turbine blades at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/wind-turbine-redesigned-original.png' | relative_url }}" alt="Revised wind turbine blades with a narrower, tapered geometry" width="854" height="699" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Blade redesign informed by the calculations</figcaption>
             </figure>
@@ -377,8 +377,8 @@ permalink: /projects/
         <details class="project-details">
             <summary>View the calculation plots</summary>
             <figure class="project-figure">
-                <a class="project-image-link project-image-link-wide" href="{{ '/assets/images/projects/wind-turbine-calculations.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the Octave calculation plots at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/wind-turbine-calculations.jpg' | relative_url }}" alt="Octave workspace and plots from the wind turbine parameter calculations" width="755" height="428" loading="lazy" decoding="async">
+                <a class="project-image-link project-image-link-wide" href="{{ '/assets/images/projects/wind-turbine-calculations-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the Octave calculation plots at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/wind-turbine-calculations-original.png' | relative_url }}" alt="Octave workspace and plots from the wind turbine parameter calculations" width="1922" height="988" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Numerical results used in the blade design process</figcaption>
             </figure>
@@ -391,18 +391,18 @@ permalink: /projects/
         <div class="project-tools" aria-label="Tools used">
             <span>Arduino</span><span>PTC Creo</span><span>CAD</span>
         </div>
-        <p>Designed the weather station components and assembly in PTC Creo, including the wind-direction connector. Wrote Arduino code to measure wind speed and direction.</p>
-        <p>The measurement code was tested on a physical weather station, connecting the mechanical design work with embedded sensing.</p>
+        <p>Worked in a team of three on the weather station components and assembly in PTC Creo, including the wind-direction connector, and on Arduino code to measure wind speed and direction.</p>
+        <p><strong>Result:</strong> the measurement code was tested on a physical weather station, connecting the mechanical design work with embedded sensing.</p>
         <div class="project-gallery">
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/weather-station-assembly.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the weather station assembly at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/weather-station-assembly.jpg' | relative_url }}" alt="Weather station CAD assembly with a wind vane and a cup anemometer" width="923" height="360" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/weather-station-assembly-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the weather station assembly at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/weather-station-assembly-original.png' | relative_url }}" alt="Weather station CAD assembly with a wind vane and a cup anemometer" width="923" height="564" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Complete weather station assembly</figcaption>
             </figure>
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/weather-station-drawing.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the wind-direction connector drawing at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/weather-station-drawing.jpg' | relative_url }}" alt="Technical drawing showing the wind-direction connector in several views" width="500" height="366" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/weather-station-drawing-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the wind-direction connector drawing at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/weather-station-drawing-original.png' | relative_url }}" alt="Technical drawing showing the wind-direction connector in several views" width="937" height="685" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Wind-direction connector drawing</figcaption>
             </figure>
@@ -419,14 +419,14 @@ permalink: /projects/
         <p>Simulated airflow around the rocket in ANSYS to study its aerodynamic behaviour. The planned launch tests could not take place because of the COVID-19 pandemic.</p>
         <div class="project-gallery">
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/bottle-rocket-cad.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the bottle rocket CAD model at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/bottle-rocket-cad.jpg' | relative_url }}" alt="Bottle rocket CAD model with a nose cone and fins" width="345" height="156" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/bottle-rocket-cad-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the bottle rocket CAD model at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/bottle-rocket-cad-original.png' | relative_url }}" alt="Bottle rocket CAD model with a nose cone and fins" width="783" height="355" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Bottle rocket model in PTC Creo</figcaption>
             </figure>
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/bottle-rocket-airflow.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the rocket airflow simulation at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/bottle-rocket-airflow.jpg' | relative_url }}" alt="ANSYS airflow pathlines around the rocket, coloured by velocity magnitude" width="454" height="262" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/bottle-rocket-airflow-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View the rocket airflow simulation at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/bottle-rocket-airflow-original.png' | relative_url }}" alt="ANSYS airflow pathlines around the rocket, coloured by velocity magnitude" width="1063" height="423" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Airflow simulation in ANSYS</figcaption>
             </figure>
