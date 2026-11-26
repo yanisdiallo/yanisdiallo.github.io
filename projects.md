@@ -78,8 +78,8 @@ permalink: /projects/
                 <figcaption>Figure 7 — Simulink controller block diagram</figcaption>
             </figure>
             <figure class="project-figure" style="grid-column: 1 / -1;">
-                <a class="project-image-link project-image-link-wide" href="{{ '/assets/images/projects/robot-arm-joint-response.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Figure 8 — Second-joint response under feedback control at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/robot-arm-joint-response.png' | relative_url }}" alt="Simulated second-joint response approaching its reference command over time" width="1323" height="645" loading="lazy" decoding="async">
+                <a class="project-image-link project-image-link-wide" href="{{ '/assets/images/projects/robot-arm-joint-response-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Figure 8 — Second-joint response under feedback control at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/robot-arm-joint-response-original.png' | relative_url }}" alt="Simulated second-joint response approaching its reference command over time" width="1919" height="936" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Figure 8 — Second-joint response under feedback control</figcaption>
             </figure>
@@ -130,8 +130,8 @@ permalink: /projects/
                 <figcaption>Reference-based measurement of coin radii</figcaption>
             </figure>
             <figure class="project-figure">
-                <a class="project-image-link" href="{{ '/assets/images/projects/opencv-multiple-objects.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Simultaneous shape detection and measurement of multiple objects at full size (opens in a new tab)">
-                    <img src="{{ '/assets/images/projects/opencv-multiple-objects.jpg' | relative_url }}" alt="OpenCV detection and dimension overlays on a rectangular card and two coins" width="639" height="479" loading="lazy" decoding="async">
+                <a class="project-image-link" href="{{ '/assets/images/projects/opencv-multiple-objects-original.png' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View Simultaneous shape detection and measurement of multiple objects at full size (opens in a new tab)">
+                    <img src="{{ '/assets/images/projects/opencv-multiple-objects-original.png' | relative_url }}" alt="OpenCV detection and dimension overlays on a rectangular card and two coins" width="799" height="594" loading="lazy" decoding="async">
                 </a>
                 <figcaption>Simultaneous shape detection and measurement of multiple objects</figcaption>
             </figure>
