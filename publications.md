@@ -8,18 +8,21 @@ permalink: /publications/
     <section class="publication-section">
         <h2 class="section-title">
             <i data-lucide="book-open"></i>
-            Conference Papers
+            Research Papers
         </h2>
 
         <div class="publication-item" id="trace-hri-2027">
             <h3 class="publication-title">TRACE: Linking Robot Explanations to Execution Evidence and Human Judgments</h3>
-            <p class="publication-authors">Yanis Diallo; Pradip Pramanick; Frank Joublin; Antonello Ceravola; Silvia Rossi; Alessandro Sperduti</p>
+            <p class="publication-authors">Yanis Diallo<sup>1</sup>; Pradip Pramanick<sup>2</sup>; Frank Joublin<sup>3</sup>; Antonello Ceravola<sup>3</sup>; Silvia Rossi<sup>4</sup>; Alessandro Sperduti<sup>1</sup></p>
+            <div class="publication-affiliations">
+                <p><sup>1</sup> Department of Mathematics, University of Padua, Italy</p>
+                <p><sup>2</sup> ICAROS, University of Naples Federico II, Italy</p>
+                <p><sup>3</sup> Honda Research Institute Europe, Germany</p>
+                <p><sup>4</sup> DIETI, University of Naples Federico II, Italy</p>
+            </div>
             <p class="publication-journal">2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027) · Santa Clara, USA · March 2027</p>
-            <p class="publication-abstract"><strong>Accepted full paper — not yet published.</strong> Accepted for presentation and publication at HRI 2027. Acceptance notification received on <time datetime="2026-12-01">December 1, 2026</time>.</p>
-            <p class="publication-abstract"><strong>Affiliations:</strong> University of Padua, Department of Mathematics, Italy (Yanis Diallo, Alessandro Sperduti); University of Naples Federico II, ICAROS, Italy (Pradip Pramanick); Honda Research Institute Europe, Germany (Frank Joublin, Antonello Ceravola); University of Naples Federico II, DIETI, Italy (Silvia Rossi).</p>
+            <p class="publication-abstract"><strong>Accepted full paper — not yet published.</strong></p>
             <div class="publication-tags">
-                <span class="publication-tag">Accepted · HRI 2027</span>
-                <span class="publication-tag">Full Paper</span>
                 <span class="publication-tag">Human-Robot Interaction</span>
                 <span class="publication-tag">Robot Explanations</span>
             </div>
@@ -30,16 +33,20 @@ permalink: /publications/
 
         <div class="publication-item">
             <h3 class="publication-title">Mobile Robot Obstacle Detection and Avoidance with NAV-YOLO</h3>
-            <p class="publication-authors">Adiuku, Ndidiamaka; Avdelidis, Nicolas P.; Tang, Gilbert; Plastropoulos, Angelos; Diallo, Yanis</p>
-            <p class="publication-journal">Proceedings of the 11th International Conference on Control, Mechatronics and Automation (ICCMA 2023)</p>
-            <p class="publication-abstract">This paper presents a novel approach to mobile robot navigation, integrating YOLOv7 for real-time obstacle detection with a hybrid navigation framework for efficient avoidance. The system demonstrates robust performance in dynamic environments, contributing to safer and more autonomous robotic operations.</p>
+            <p class="publication-authors">Ndidiamaka Adiuku<sup>1</sup>; Nicolas P. Avdelidis<sup>1</sup>; Gilbert Tang<sup>2</sup>; Angelos Plastropoulos<sup>1</sup>; Yanis Diallo<sup>2</sup></p>
+            <div class="publication-affiliations">
+                <p><sup>1</sup> Integrated Vehicle Health Management Centre (IVHM), School of Aerospace, Transport and Manufacturing, Cranfield University, UK</p>
+                <p><sup>2</sup> Center for Robotics and Assembly, School of Aerospace, Transport and Manufacturing, Cranfield University, UK</p>
+            </div>
+            <p class="publication-journal">International Journal of Mechanical Engineering and Robotics Research, Vol. 13, No. 2, pp. 219–226, 2024</p>
+            <p class="publication-abstract">This paper presents a novel approach to mobile robot navigation, integrating YOLOv5 for real-time obstacle detection with a hybrid navigation framework for efficient avoidance. The system demonstrates robust performance in dynamic environments, contributing to safer and more autonomous robotic operations.</p>
             <div class="publication-tags">
                 <span class="publication-tag">Robotics</span>
-                <span class="publication-tag">YOLOv7</span>
+                <span class="publication-tag">YOLOv5</span>
                 <span class="publication-tag">Obstacle Avoidance</span>
                 <span class="publication-tag">ROS</span>
             </div>
-           <a href="https://dspace.lib.cranfield.ac.uk/items/5e9eb087-ae41-4715-9dc9-d9ab00db0fe2" target="_blank" rel="noopener noreferrer" class="publication-link">
+           <a href="https://doi.org/10.18178/ijmerr.13.2.219-226" target="_blank" rel="noopener noreferrer" class="publication-link">
                 Read Paper <i data-lucide="external-link"></i>
             </a>
         </div>

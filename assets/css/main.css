@@ -1231,3 +1231,25 @@ a:hover {
   }
 }
 
+
+/* Compact author affiliations, shared by research papers. */
+.publication-authors sup {
+  color: var(--primary-color);
+  font-size: 0.7em;
+  margin-left: 0.15em;
+}
+
+.publication-affiliations {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  margin: var(--spacing-sm) 0 var(--spacing-md);
+  color: var(--text-secondary);
+  font-size: var(--font-size-xs);
+  line-height: 1.6;
+}
+
+.publication-affiliations p {
+  margin: 0;
+}
