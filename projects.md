@@ -6,10 +6,11 @@ permalink: /projects/
 
 <div class="projects-content">
     <div class="projects-intro">
-        <p>Current work on humanoid balance and robot manipulation, followed by selected projects from Cranfield University and ECAM Lyon.</p>
+        <p>Experiments in humanoid balance and robot manipulation, followed by selected projects from Cranfield University and ECAM Lyon.</p>
         <nav class="project-jump-links" aria-label="On this page">
             <a href="#g1-balance">G1 humanoid</a>
             <a href="#hit-zip">HIT ZIP · UR10e</a>
+            <a href="#locobot">LoCoBot · Isaac Lab</a>
             <a href="#nav-yolo">NAV-YOLO</a>
             <a href="#robot-arm-control">Robot arm control</a>
             <a href="#smart-hangar">Smart Hangar</a>
@@ -76,6 +77,34 @@ permalink: /projects/
             </figure>
         </div>
         <p>I use Gazebo to test motions in simulation. A separate read-only RTDE connection lets RViz mirror the physical arm’s joint positions. The gripper state is simulated, and task automation is still in development.</p>
+    </article>
+
+    <article class="portfolio-project" id="locobot" aria-labelledby="locobot-title">
+        <p class="project-kicker">Mobile manipulation · 2025</p>
+        <h2 id="locobot-title">Building parallel environments for book pickup with LoCoBot</h2>
+        <div class="project-tools"><span>Isaac Sim</span><span>Isaac Lab</span><span>PPO</span><span>skrl</span><span>OpenVLA</span></div>
+        <p>I built an Isaac Lab task in which a LoCoBot WX250s had to pick up a book from the floor and place it on a shelf. I designed rewards for reaching, grasping, lifting and placing the book.</p>
+        <p>When I first ran several scenes together, robots spawned on top of one another. I fixed the overlap by positioning each robot, book and shelf relative to its own environment’s origin.</p>
+        <div class="project-gallery">
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/locobot-isaac.webp' | relative_url }}" target="_blank" rel="noopener noreferrer">
+                    <img src="{{ '/assets/images/projects/locobot-isaac.webp' | relative_url }}" alt="LoCoBot facing a low shelf with a book on the floor between them" width="1195" height="663" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Isaac Sim screenshot from September 2025. A single book pickup scene.</figcaption>
+            </figure>
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/locobot-parallel.webp' | relative_url }}" target="_blank" rel="noopener noreferrer">
+                    <img src="{{ '/assets/images/projects/locobot-parallel.webp' | relative_url }}" alt="One central LoCoBot scene surrounded by six others in a ring" width="1600" height="1040" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Blender reconstruction using the project’s 3D models. Six scenes surround a seventh at a radius of two metres.</figcaption>
+            </figure>
+        </div>
+        <p>I ran PPO across 256 parallel environments on the university cluster and tracked grasping, lifting and placement separately. The main unresolved issue was early episode termination.</p>
+        <details class="project-details">
+            <summary>What the PPO and OpenVLA trials revealed</summary>
+            <p>In the final PPO run, episodes lasted one step on average and the robot recorded no successful grasps. The training losses became non-finite at step 1,400.</p>
+            <p>I also tested OpenVLA-7B on the same task. The camera pipeline fell back to a synthetic image, and fine-tuning stopped at the fourth episode because the model predictions and target labels had different lengths.</p>
+        </details>
     </article>
 
     <article class="portfolio-project" id="nav-yolo" aria-labelledby="nav-yolo-title">
