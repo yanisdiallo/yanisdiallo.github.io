@@ -1066,6 +1066,18 @@ a:hover {
   margin-top: var(--spacing-xl);
 }
 
+.project-gallery + p {
+  margin-top: var(--spacing-lg);
+}
+
+.project-gallery-station {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.project-gallery-station .project-image-link {
+  aspect-ratio: 1;
+}
+
 .project-figure {
   min-width: 0;
   margin: 0;

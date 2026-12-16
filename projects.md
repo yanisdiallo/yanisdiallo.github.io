@@ -6,9 +6,10 @@ permalink: /projects/
 
 <div class="projects-content">
     <div class="projects-intro">
-        <p><em>More to be added soon.</em></p>
-        <p>Selected academic projects in autonomous robotics, computer vision, machine learning, product innovation and embedded systems, from Cranfield University to ECAM Lyon.</p>
+        <p>Current work on humanoid balance and robot manipulation, followed by selected projects from Cranfield University and ECAM Lyon.</p>
         <nav class="project-jump-links" aria-label="On this page">
+            <a href="#g1-balance">G1 humanoid</a>
+            <a href="#hit-zip">HIT ZIP · UR10e</a>
             <a href="#nav-yolo">NAV-YOLO</a>
             <a href="#robot-arm-control">Robot arm control</a>
             <a href="#smart-hangar">Smart Hangar</a>
@@ -27,6 +28,55 @@ permalink: /projects/
         </nav>
         <p class="project-gallery-hint">Select an image to view it at full size.</p>
     </div>
+
+    <article class="portfolio-project" id="g1-balance" aria-labelledby="g1-title">
+        <p class="project-kicker">Personal project · In progress · 2026</p>
+        <h2 id="g1-title">Training the Unitree G1 to shift its weight before a kick</h2>
+        <div class="project-tools"><span>MuJoCo Playground</span><span>JAX</span><span>Brax</span><span>PPO</span></div>
+        <p>My goal is to teach a simulated G1 to kick a football. The first challenge is to transfer its weight onto the supporting leg. At the start of each episode, a random command tells the same policy which foot to lift.</p>
+        <p>I designed a reward that encourages foot clearance up to 15 cm and penalises loss of support, torso tilt and horizontal drift. I train the policy in 256 parallel environments.</p>
+        <div class="project-gallery">
+            <figure class="project-figure">
+                <video controls muted playsinline preload="metadata" width="640" height="480" style="display:block;width:100%;height:auto;border-radius:var(--radius-md)" aria-label="Simulated G1 shifting its weight and lifting one foot" poster="{{ '/assets/images/projects/g1-balance.jpg' | relative_url }}" src="{{ '/assets/images/projects/g1-balance.mp4' | relative_url }}"></video>
+                <figcaption>MuJoCo rollout. The G1 lifts one foot and sways as it adjusts its balance.</figcaption>
+            </figure>
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/g1-return.svg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+                    <img src="{{ '/assets/images/projects/g1-return.svg' | relative_url }}" alt="Mean return rose from −2.10 to 4.43 in 10.49 million additional environment steps." decoding="async">
+                </a>
+                <figcaption>One continued training run. Return measures the combined reward, including posture and foot contact.</figcaption>
+            </figure>
+        </div>
+        <p>Mean return rose from −2.10 to 4.43 over 10.49 million additional steps. The next test is to measure how often the G1 holds the requested foot off the ground for three seconds without losing support, separately for each side.</p>
+    </article>
+
+    <article class="portfolio-project" id="hit-zip" aria-labelledby="hit-title">
+        <p class="project-kicker">HIT ZIP · In progress · 2026</p>
+        <h2 id="hit-title">Reconstructing a UR10e workstation for motion planning</h2>
+        <div class="project-tools"><span>ROS 2</span><span>Gazebo</span><span>MoveIt 2</span><span>RViz</span><span>Blender</span><span>RTDE</span></div>
+        <p>I combined physical measurements and a 3D scan captured with KIRI to model the HIT workstation in Blender. Overlaying the model on a photograph helped me check how the simulated workspace lined up with the real bench.</p>
+        <div class="project-gallery project-gallery-station">
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/scan_kiri.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+                    <img src="{{ '/assets/images/projects/scan_kiri.jpg' | relative_url }}" alt="Front, side and overhead views of the scanned UR10e workstation" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Three views of the workstation from the KIRI scan.</figcaption>
+            </figure>
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/superposition_photo.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+                    <img src="{{ '/assets/images/projects/superposition_photo.jpg' | relative_url }}" alt="Station geometry overlaid on a photograph of the physical workstation" decoding="async">
+                </a>
+                <figcaption>Checking the model against the physical station.</figcaption>
+            </figure>
+            <figure class="project-figure">
+                <a class="project-image-link" href="{{ '/assets/images/projects/moveit_station.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
+                    <img src="{{ '/assets/images/projects/moveit_station.jpg' | relative_url }}" alt="UR10e trajectory visualised in RViz with the workstation model" decoding="async">
+                </a>
+                <figcaption>A MoveIt motion plan for the UR10e with an OnRobot RG6 gripper.</figcaption>
+            </figure>
+        </div>
+        <p>I use Gazebo to test motions in simulation. A separate read-only RTDE connection lets RViz mirror the physical arm’s joint positions. The gripper state is simulated, and task automation is still in development.</p>
+    </article>
 
     <article class="portfolio-project" id="nav-yolo" aria-labelledby="nav-yolo-title">
         <p class="project-kicker">MSc thesis · Cranfield University · 2023</p>

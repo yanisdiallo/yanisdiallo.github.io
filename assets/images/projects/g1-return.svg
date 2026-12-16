@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" font-family="Calibri, Carlito, Arial, sans-serif" font-size="21" fill="#595959" text-anchor="middle">
+<title>Mean episode return</title>
+<desc>Continued PPO training, seed 0. Five evaluations over 10.49 million additional environment steps.</desc>
+<rect width="640" height="480" fill="white"/>
+<text x="320" y="41" font-size="30">Mean episode return</text>
+<path d="M60 395H610" stroke="#d9d9d9" stroke-width="1.5"/><text x="33" y="402">-3</text>
+<path d="M60 355H610" stroke="#d9d9d9" stroke-width="1.5"/><text x="33" y="362">-2</text>
+<path d="M60 315H610" stroke="#d9d9d9" stroke-width="1.5"/><text x="33" y="322">-1</text>
+<path d="M60 275H610" stroke="#bfbfbf" stroke-width="1.5"/><text x="33" y="282">0</text>
+<path d="M60 235H610" stroke="#d9d9d9" stroke-width="1.5"/><text x="33" y="242">1</text>
+<path d="M60 195H610" stroke="#d9d9d9" stroke-width="1.5"/><text x="33" y="202">2</text>
+<path d="M60 155H610" stroke="#d9d9d9" stroke-width="1.5"/><text x="33" y="162">3</text>
+<path d="M60 115H610" stroke="#d9d9d9" stroke-width="1.5"/><text x="33" y="122">4</text>
+<path d="M60 75H610" stroke="#d9d9d9" stroke-width="1.5"/><text x="33" y="82">5</text>
+<text x="60" y="426">0</text>
+<text x="160" y="426">2</text>
+<text x="260" y="426">4</text>
+<text x="360" y="426">6</text>
+<text x="460" y="426">8</text>
+<text x="560" y="426">10</text>
+<text x="335" y="466" font-size="23">Additional environment steps (millions)</text>
+<polyline fill="none" stroke="#4472C4" stroke-width="4" points="60.000,358.821 191.072,237.041 322.144,189.614 453.216,156.095 584.288,97.992"/>
+<circle cx="60.000" cy="358.821" r="6" fill="#4472C4"/>
+<circle cx="191.072" cy="237.041" r="6" fill="#4472C4"/>
+<circle cx="322.144" cy="189.614" r="6" fill="#4472C4"/>
+<circle cx="453.216" cy="156.095" r="6" fill="#4472C4"/>
+<circle cx="584.288" cy="97.992" r="6" fill="#4472C4"/>
+</svg>
