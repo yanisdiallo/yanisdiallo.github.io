@@ -99,7 +99,7 @@ permalink: /projects/
                 <figcaption>Blender reconstruction using the project’s 3D models. Six scenes surround a seventh at a radius of two metres.</figcaption>
             </figure>
         </div>
-        <p>I ran PPO across 256 parallel environments on the university cluster and tracked grasping, lifting and placement separately. The main unresolved issue was early episode termination.</p>
+        <p>I ran PPO across 256 parallel environments and tracked grasping, lifting and placement separately. The main unresolved issue was early episode termination.</p>
         <details class="project-details">
             <summary>What the PPO and OpenVLA trials revealed</summary>
             <p>In the final PPO run, episodes lasted one step on average and the robot recorded no successful grasps. The training losses became non-finite at step 1,400.</p>
